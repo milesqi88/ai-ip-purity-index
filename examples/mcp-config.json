@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ipure": {
+      "url": "https://ipure.dev/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_IPURE_API_KEY"
+      }
+    }
+  }
+}

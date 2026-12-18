@@ -1,0 +1,2791 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-18T09:36:02.470Z",
+  "source": {
+    "name": "IPure",
+    "url": "https://ipure.dev/en",
+    "mcpUrl": "https://ipure.dev/en/mcp",
+    "batchUrl": "https://ipure.dev/en/batch",
+    "providersUrl": "https://ipure.dev/en/providers",
+    "skillsUrl": "https://github.com/milesqi88/ipure-skills"
+  },
+  "methodology": {
+    "sampleNote": "Aggregated from real IPs checked on IPure. Samples are self-selected (skewing toward VPS, proxy, and developer egress IPs) and do not represent a random scan of the internet.",
+    "providerMinSamples": 50,
+    "asnMinSamples": 100,
+    "privacyGuarantee": "Zero user query records, residential IPs, or mobile IPs are ever exported. Only provider/ASN aggregates above sample thresholds and 28 curated public DNS resolvers are published.",
+    "scoringScale": "0-100 purity score (higher is cleaner). Scenario usablePct = score >= 50 (Fair or better); goodPct = score >= 70 (Good or better). AI scenario excludes restricted regions from the eligible denominator."
+  },
+  "summary": {
+    "totalIpsAnalyzed": 144131,
+    "hostingIpsAnalyzed": 66597,
+    "providersTracked": 27,
+    "topHostingAsnsTracked": 30,
+    "overall": {
+      "sampleCount": 144131,
+      "medianPurity": 74,
+      "avgPurity": 68.6,
+      "p25Purity": 42,
+      "p75Purity": 100,
+      "score50PlusPct": 67.1,
+      "score70PlusPct": 51.6,
+      "blacklistAbusePct": 17,
+      "nativeIpPct": 76.7,
+      "vpnFlagPct": 38.1,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 109388,
+          "restrictedRegionPct": 24.1,
+          "usablePct": 88.1,
+          "goodPct": 40.2,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 90,
+          "goodPct": 50.8,
+          "medianScore": 72
+        },
+        "social": {
+          "usablePct": 89.3,
+          "medianScore": 64
+        },
+        "email": {
+          "usablePct": 88.3,
+          "medianScore": 80
+        }
+      }
+    }
+  },
+  "networkTypes": [
+    {
+      "type": "hosting",
+      "sharePct": 46.2,
+      "sampleCount": 66597,
+      "medianPurity": 43,
+      "avgPurity": 41.3,
+      "p25Purity": 29,
+      "p75Purity": 55,
+      "score50PlusPct": 36.1,
+      "score70PlusPct": 5.4,
+      "blacklistAbusePct": 20.6,
+      "nativeIpPct": 57.3,
+      "vpnFlagPct": 78.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 59694,
+          "restrictedRegionPct": 10.4,
+          "usablePct": 79,
+          "goodPct": 0.1,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 79.7,
+          "goodPct": 3.7,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 79,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 82.7,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "type": "business",
+      "sharePct": 32,
+      "sampleCount": 46106,
+      "medianPurity": 100,
+      "avgPurity": 90.9,
+      "p25Purity": 90,
+      "p75Purity": 100,
+      "score50PlusPct": 93.7,
+      "score70PlusPct": 90.6,
+      "blacklistAbusePct": 13.7,
+      "nativeIpPct": 92.3,
+      "vpnFlagPct": 3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 32074,
+          "restrictedRegionPct": 30.4,
+          "usablePct": 99.3,
+          "goodPct": 88.2,
+          "medianScore": 95
+        },
+        "streaming": {
+          "usablePct": 99.1,
+          "goodPct": 89.4,
+          "medianScore": 100
+        },
+        "social": {
+          "usablePct": 98.4,
+          "medianScore": 95
+        },
+        "email": {
+          "usablePct": 93.2,
+          "medianScore": 95
+        }
+      }
+    },
+    {
+      "type": "residential",
+      "sharePct": 9.9,
+      "sampleCount": 14299,
+      "medianPurity": 100,
+      "avgPurity": 92,
+      "p25Purity": 99,
+      "p75Purity": 100,
+      "score50PlusPct": 91.5,
+      "score70PlusPct": 90.3,
+      "blacklistAbusePct": 19.6,
+      "nativeIpPct": 95.1,
+      "vpnFlagPct": 4.1,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 11878,
+          "restrictedRegionPct": 16.9,
+          "usablePct": 98.1,
+          "goodPct": 89.7,
+          "medianScore": 100
+        },
+        "streaming": {
+          "usablePct": 98,
+          "goodPct": 93.2,
+          "medianScore": 100
+        },
+        "social": {
+          "usablePct": 96.8,
+          "medianScore": 100
+        },
+        "email": {
+          "usablePct": 90.1,
+          "medianScore": 100
+        }
+      }
+    },
+    {
+      "type": "mobile",
+      "sharePct": 11.4,
+      "sampleCount": 16470,
+      "medianPurity": 100,
+      "avgPurity": 96.4,
+      "p25Purity": 100,
+      "p75Purity": 100,
+      "score50PlusPct": 96.3,
+      "score70PlusPct": 95.4,
+      "blacklistAbusePct": 9.4,
+      "nativeIpPct": 96.4,
+      "vpnFlagPct": 0.5,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 5151,
+          "restrictedRegionPct": 68.7,
+          "usablePct": 99.1,
+          "goodPct": 93.7,
+          "medianScore": 100
+        },
+        "streaming": {
+          "usablePct": 99.4,
+          "goodPct": 96.3,
+          "medianScore": 100
+        },
+        "social": {
+          "usablePct": 98.9,
+          "medianScore": 100
+        },
+        "email": {
+          "usablePct": 95.7,
+          "medianScore": 98
+        }
+      }
+    },
+    {
+      "type": "unknown",
+      "sharePct": 0.4,
+      "sampleCount": 647,
+      "medianPurity": 78,
+      "avgPurity": 72.4,
+      "p25Purity": 63,
+      "p75Purity": 95,
+      "score50PlusPct": 83.3,
+      "score70PlusPct": 58.7,
+      "blacklistAbusePct": 19.6,
+      "nativeIpPct": 52.1,
+      "vpnFlagPct": 55.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 581,
+          "restrictedRegionPct": 10.2,
+          "usablePct": 93.6,
+          "goodPct": 33.9,
+          "medianScore": 60
+        },
+        "streaming": {
+          "usablePct": 95.7,
+          "goodPct": 52.1,
+          "medianScore": 71
+        },
+        "social": {
+          "usablePct": 88.3,
+          "medianScore": 60
+        },
+        "email": {
+          "usablePct": 82.2,
+          "medianScore": 73
+        }
+      }
+    }
+  ],
+  "providers": [
+    {
+      "slug": "aws",
+      "name": "AWS",
+      "category": "cloud",
+      "asns": [
+        16509,
+        14618
+      ],
+      "mainAsn": 16509,
+      "sampleCount": 11784,
+      "medianPurity": 30,
+      "avgPurity": 32.3,
+      "p25Purity": 29,
+      "p75Purity": 37,
+      "score50PlusPct": 7.1,
+      "score70PlusPct": 0.1,
+      "blacklistAbusePct": 6.1,
+      "nativeIpPct": 18.6,
+      "vpnFlagPct": 92.2,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 10609,
+          "restrictedRegionPct": 10,
+          "usablePct": 94.2,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 94,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 93.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 95.8,
+          "medianScore": 57
+        }
+      }
+    },
+    {
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "category": "edge",
+      "asns": [
+        13335
+      ],
+      "mainAsn": 13335,
+      "note": "Includes Cloudflare WARP exits, Workers egress, and edge infrastructure",
+      "sampleCount": 3493,
+      "medianPurity": 38,
+      "avgPurity": 38.6,
+      "p25Purity": 35,
+      "p75Purity": 55,
+      "score50PlusPct": 33.5,
+      "score70PlusPct": 4.9,
+      "blacklistAbusePct": 29.5,
+      "nativeIpPct": 30.8,
+      "vpnFlagPct": 63.1,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 3147,
+          "restrictedRegionPct": 9.9,
+          "usablePct": 69,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 70.2,
+          "goodPct": 0.1,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 70.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 73.7,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "slug": "linode",
+      "name": "Linode (Akamai)",
+      "category": "vps",
+      "asns": [
+        63949
+      ],
+      "mainAsn": 63949,
+      "note": "Akamai Connected Cloud",
+      "sampleCount": 2820,
+      "medianPurity": 34,
+      "avgPurity": 31.1,
+      "p25Purity": 22,
+      "p75Purity": 45,
+      "score50PlusPct": 17.6,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 24.8,
+      "nativeIpPct": 44.9,
+      "vpnFlagPct": 82.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 2820,
+          "restrictedRegionPct": 0,
+          "usablePct": 74.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 74.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 74.4,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 77.1,
+          "medianScore": 58
+        }
+      }
+    },
+    {
+      "slug": "tencent-cloud",
+      "name": "Tencent Cloud",
+      "category": "cloud",
+      "asns": [
+        132203,
+        45090
+      ],
+      "mainAsn": 132203,
+      "note": "Includes international and mainland China regions",
+      "sampleCount": 2028,
+      "medianPurity": 51,
+      "avgPurity": 39.9,
+      "p25Purity": 6,
+      "p75Purity": 60,
+      "score50PlusPct": 53.3,
+      "score70PlusPct": 0.1,
+      "blacklistAbusePct": 36.7,
+      "nativeIpPct": 95.2,
+      "vpnFlagPct": 98.4,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1412,
+          "restrictedRegionPct": 30.4,
+          "usablePct": 61.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 63.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 63.3,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 66.5,
+          "medianScore": 69
+        }
+      }
+    },
+    {
+      "slug": "oracle-cloud",
+      "name": "Oracle Cloud",
+      "category": "cloud",
+      "asns": [
+        31898
+      ],
+      "mainAsn": 31898,
+      "sampleCount": 1928,
+      "medianPurity": 32,
+      "avgPurity": 30.9,
+      "p25Purity": 21,
+      "p75Purity": 40,
+      "score50PlusPct": 13.8,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 12.7,
+      "nativeIpPct": 28.6,
+      "vpnFlagPct": 92.6,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1928,
+          "restrictedRegionPct": 0,
+          "usablePct": 87.3,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 87.3,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 87.3,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 88.5,
+          "medianScore": 58
+        }
+      }
+    },
+    {
+      "slug": "colocrossing",
+      "name": "ColoCrossing",
+      "category": "vps",
+      "asns": [
+        36352
+      ],
+      "mainAsn": 36352,
+      "note": "Shared ranges used by RackNerd and other budget VPS hosts",
+      "sampleCount": 1598,
+      "medianPurity": 48,
+      "avgPurity": 47.4,
+      "p25Purity": 44,
+      "p75Purity": 55,
+      "score50PlusPct": 43.9,
+      "score70PlusPct": 0.5,
+      "blacklistAbusePct": 17.3,
+      "nativeIpPct": 92.7,
+      "vpnFlagPct": 93,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1598,
+          "restrictedRegionPct": 0,
+          "usablePct": 82.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 82.7,
+          "goodPct": 0.2,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 82.5,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 85,
+          "medianScore": 59
+        }
+      }
+    },
+    {
+      "slug": "alibaba-cloud",
+      "name": "Alibaba Cloud",
+      "category": "cloud",
+      "asns": [
+        45102,
+        37963
+      ],
+      "mainAsn": 45102,
+      "note": "Includes international and mainland China regions",
+      "sampleCount": 1522,
+      "medianPurity": 42,
+      "avgPurity": 40.3,
+      "p25Purity": 29,
+      "p75Purity": 58,
+      "score50PlusPct": 38.2,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 21.4,
+      "nativeIpPct": 56,
+      "vpnFlagPct": 95.6,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 727,
+          "restrictedRegionPct": 52.2,
+          "usablePct": 72.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 78.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 78.6,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 81.8,
+          "medianScore": 63
+        }
+      }
+    },
+    {
+      "slug": "microsoft-azure",
+      "name": "Microsoft Azure",
+      "category": "cloud",
+      "asns": [
+        8075
+      ],
+      "mainAsn": 8075,
+      "note": "Microsoft ranges, including Azure and Microsoft services",
+      "sampleCount": 1475,
+      "medianPurity": 30,
+      "avgPurity": 27.9,
+      "p25Purity": 4,
+      "p75Purity": 45,
+      "score50PlusPct": 19.3,
+      "score70PlusPct": 2.1,
+      "blacklistAbusePct": 47.8,
+      "nativeIpPct": 39,
+      "vpnFlagPct": 85,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1381,
+          "restrictedRegionPct": 6.4,
+          "usablePct": 52.4,
+          "goodPct": 0.8,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 53.9,
+          "goodPct": 2.1,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 53.1,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 53.2,
+          "medianScore": 53
+        }
+      }
+    },
+    {
+      "slug": "digitalocean",
+      "name": "DigitalOcean",
+      "category": "vps",
+      "asns": [
+        14061
+      ],
+      "mainAsn": 14061,
+      "sampleCount": 1456,
+      "medianPurity": 38,
+      "avgPurity": 35,
+      "p25Purity": 23,
+      "p75Purity": 50,
+      "score50PlusPct": 29.3,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 31.4,
+      "nativeIpPct": 66.7,
+      "vpnFlagPct": 94.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1456,
+          "restrictedRegionPct": 0,
+          "usablePct": 68.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 68.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 68.4,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 74.9,
+          "medianScore": 57
+        }
+      }
+    },
+    {
+      "slug": "vultr",
+      "name": "Vultr",
+      "category": "vps",
+      "asns": [
+        20473
+      ],
+      "mainAsn": 20473,
+      "sampleCount": 1445,
+      "medianPurity": 42,
+      "avgPurity": 40.4,
+      "p25Purity": 30,
+      "p75Purity": 50,
+      "score50PlusPct": 30.1,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 5.6,
+      "nativeIpPct": 55.3,
+      "vpnFlagPct": 92.7,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1445,
+          "restrictedRegionPct": 0,
+          "usablePct": 94.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 94.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 94.1,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 97.2,
+          "medianScore": 64
+        }
+      }
+    },
+    {
+      "slug": "datacamp",
+      "name": "Datacamp / CDN77",
+      "category": "vps",
+      "asns": [
+        212238
+      ],
+      "mainAsn": 212238,
+      "sampleCount": 1231,
+      "medianPurity": 42,
+      "avgPurity": 39.9,
+      "p25Purity": 30,
+      "p75Purity": 54,
+      "score50PlusPct": 34.5,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 42.3,
+      "nativeIpPct": 65.6,
+      "vpnFlagPct": 94.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1192,
+          "restrictedRegionPct": 3.2,
+          "usablePct": 48.2,
+          "goodPct": 0,
+          "medianScore": 17
+        },
+        "streaming": {
+          "usablePct": 49.1,
+          "goodPct": 0,
+          "medianScore": 38
+        },
+        "social": {
+          "usablePct": 49.1,
+          "medianScore": 19
+        },
+        "email": {
+          "usablePct": 64.8,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "slug": "dmit",
+      "name": "DMIT",
+      "category": "vps",
+      "asns": [
+        906
+      ],
+      "mainAsn": 906,
+      "sampleCount": 1220,
+      "medianPurity": 48,
+      "avgPurity": 47.8,
+      "p25Purity": 44,
+      "p75Purity": 57,
+      "score50PlusPct": 43.4,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 2.6,
+      "nativeIpPct": 82.3,
+      "vpnFlagPct": 100,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1081,
+          "restrictedRegionPct": 11.4,
+          "usablePct": 96.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 96.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 96.6,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 97.2,
+          "medianScore": 59
+        }
+      }
+    },
+    {
+      "slug": "bandwagonhost",
+      "name": "BandwagonHost",
+      "category": "vps",
+      "asns": [
+        25820
+      ],
+      "mainAsn": 25820,
+      "note": "IT7 Networks ranges",
+      "sampleCount": 1093,
+      "medianPurity": 38,
+      "avgPurity": 38.9,
+      "p25Purity": 34,
+      "p75Purity": 44,
+      "score50PlusPct": 6,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 2.1,
+      "nativeIpPct": 4.9,
+      "vpnFlagPct": 93.1,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1087,
+          "restrictedRegionPct": 0.5,
+          "usablePct": 97.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 97.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 97.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 99.1,
+          "medianScore": 65
+        }
+      }
+    },
+    {
+      "slug": "akile",
+      "name": "Akile",
+      "category": "vps",
+      "asns": [
+        61112
+      ],
+      "mainAsn": 61112,
+      "sampleCount": 1029,
+      "medianPurity": 62,
+      "avgPurity": 62.2,
+      "p25Purity": 54,
+      "p75Purity": 73,
+      "score50PlusPct": 81.4,
+      "score70PlusPct": 32.5,
+      "blacklistAbusePct": 7.1,
+      "nativeIpPct": 51.6,
+      "vpnFlagPct": 2.7,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 734,
+          "restrictedRegionPct": 28.7,
+          "usablePct": 94.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 95.4,
+          "goodPct": 24.9,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 93.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 96,
+          "medianScore": 80
+        }
+      }
+    },
+    {
+      "slug": "gcore",
+      "name": "Gcore",
+      "category": "vps",
+      "asns": [
+        199524
+      ],
+      "mainAsn": 199524,
+      "sampleCount": 1014,
+      "medianPurity": 45,
+      "avgPurity": 42.4,
+      "p25Purity": 35,
+      "p75Purity": 53,
+      "score50PlusPct": 31.5,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 23.8,
+      "nativeIpPct": 78.2,
+      "vpnFlagPct": 84,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 913,
+          "restrictedRegionPct": 10,
+          "usablePct": 76.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 76.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 76.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 81.9,
+          "medianScore": 59
+        }
+      }
+    },
+    {
+      "slug": "ovhcloud",
+      "name": "OVHcloud",
+      "category": "vps",
+      "asns": [
+        16276
+      ],
+      "mainAsn": 16276,
+      "sampleCount": 993,
+      "medianPurity": 46,
+      "avgPurity": 41.5,
+      "p25Purity": 34,
+      "p75Purity": 54,
+      "score50PlusPct": 38.3,
+      "score70PlusPct": 0.3,
+      "blacklistAbusePct": 35.9,
+      "nativeIpPct": 89.7,
+      "vpnFlagPct": 90.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 991,
+          "restrictedRegionPct": 0.2,
+          "usablePct": 63.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 63.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 63.5,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 67.9,
+          "medianScore": 57
+        }
+      }
+    },
+    {
+      "slug": "bage",
+      "name": "BAGE",
+      "category": "vps",
+      "asns": [
+        63150
+      ],
+      "mainAsn": 63150,
+      "sampleCount": 841,
+      "medianPurity": 50,
+      "avgPurity": 50,
+      "p25Purity": 45,
+      "p75Purity": 58,
+      "score50PlusPct": 51.4,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 5.8,
+      "nativeIpPct": 94.5,
+      "vpnFlagPct": 88.9,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 667,
+          "restrictedRegionPct": 20.7,
+          "usablePct": 94.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 94.4,
+          "goodPct": 0.1,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 94.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 96.2,
+          "medianScore": 64
+        }
+      }
+    },
+    {
+      "slug": "google-cloud",
+      "name": "Google Cloud",
+      "category": "cloud",
+      "asns": [
+        396982
+      ],
+      "mainAsn": 396982,
+      "sampleCount": 805,
+      "medianPurity": 39,
+      "avgPurity": 36.4,
+      "p25Purity": 27,
+      "p75Purity": 46,
+      "score50PlusPct": 22.2,
+      "score70PlusPct": 2.4,
+      "blacklistAbusePct": 19,
+      "nativeIpPct": 33.7,
+      "vpnFlagPct": 95.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 775,
+          "restrictedRegionPct": 3.7,
+          "usablePct": 80.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 81,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 80.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 84.6,
+          "medianScore": 68
+        }
+      }
+    },
+    {
+      "slug": "m247",
+      "name": "M247",
+      "category": "vps",
+      "asns": [
+        9009
+      ],
+      "mainAsn": 9009,
+      "note": "Widely used by commercial VPN and proxy providers",
+      "sampleCount": 758,
+      "medianPurity": 38,
+      "avgPurity": 34.1,
+      "p25Purity": 24,
+      "p75Purity": 49,
+      "score50PlusPct": 23.9,
+      "score70PlusPct": 0.1,
+      "blacklistAbusePct": 49.6,
+      "nativeIpPct": 70.2,
+      "vpnFlagPct": 94.6,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 711,
+          "restrictedRegionPct": 6.2,
+          "usablePct": 42.6,
+          "goodPct": 0,
+          "medianScore": 14
+        },
+        "streaming": {
+          "usablePct": 43.9,
+          "goodPct": 0,
+          "medianScore": 33
+        },
+        "social": {
+          "usablePct": 43.9,
+          "medianScore": 14
+        },
+        "email": {
+          "usablePct": 57.8,
+          "medianScore": 50
+        }
+      }
+    },
+    {
+      "slug": "zenlayer",
+      "name": "Zenlayer",
+      "category": "vps",
+      "asns": [
+        21859,
+        62610
+      ],
+      "mainAsn": 21859,
+      "sampleCount": 566,
+      "medianPurity": 44,
+      "avgPurity": 41.9,
+      "p25Purity": 35,
+      "p75Purity": 55,
+      "score50PlusPct": 32.7,
+      "score70PlusPct": 0.4,
+      "blacklistAbusePct": 14.7,
+      "nativeIpPct": 60.2,
+      "vpnFlagPct": 91.5,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 512,
+          "restrictedRegionPct": 9.5,
+          "usablePct": 83.2,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 84.1,
+          "goodPct": 0.2,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 83.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 87.5,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "slug": "leaseweb",
+      "name": "Leaseweb",
+      "category": "vps",
+      "asns": [
+        59253,
+        134351,
+        395954,
+        60781,
+        16265,
+        30633
+      ],
+      "mainAsn": 59253,
+      "sampleCount": 471,
+      "medianPurity": 48,
+      "avgPurity": 48.6,
+      "p25Purity": 43,
+      "p75Purity": 58,
+      "score50PlusPct": 45,
+      "score70PlusPct": 6.2,
+      "blacklistAbusePct": 17.4,
+      "nativeIpPct": 95.1,
+      "vpnFlagPct": 65.6,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 471,
+          "restrictedRegionPct": 0,
+          "usablePct": 82.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 83.7,
+          "goodPct": 4,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 82.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 85.8,
+          "medianScore": 59
+        }
+      }
+    },
+    {
+      "slug": "hetzner",
+      "name": "Hetzner",
+      "category": "vps",
+      "asns": [
+        24940
+      ],
+      "mainAsn": 24940,
+      "sampleCount": 280,
+      "medianPurity": 48,
+      "avgPurity": 46.8,
+      "p25Purity": 43,
+      "p75Purity": 58,
+      "score50PlusPct": 43.9,
+      "score70PlusPct": 0.4,
+      "blacklistAbusePct": 22.9,
+      "nativeIpPct": 94.6,
+      "vpnFlagPct": 93.9,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 280,
+          "restrictedRegionPct": 0,
+          "usablePct": 76.8,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 76.8,
+          "goodPct": 0.4,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 76.8,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 82.9,
+          "medianScore": 59
+        }
+      }
+    },
+    {
+      "slug": "scaleway",
+      "name": "Scaleway",
+      "category": "vps",
+      "asns": [
+        12876
+      ],
+      "mainAsn": 12876,
+      "sampleCount": 272,
+      "medianPurity": 45,
+      "avgPurity": 42.6,
+      "p25Purity": 36,
+      "p75Purity": 54,
+      "score50PlusPct": 38.6,
+      "score70PlusPct": 0.4,
+      "blacklistAbusePct": 33.8,
+      "nativeIpPct": 97.1,
+      "vpnFlagPct": 89.7,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 272,
+          "restrictedRegionPct": 0,
+          "usablePct": 66.2,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 66.2,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 66.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 72.1,
+          "medianScore": 57
+        }
+      }
+    },
+    {
+      "slug": "contabo",
+      "name": "Contabo",
+      "category": "vps",
+      "asns": [
+        141995,
+        51167,
+        40021
+      ],
+      "mainAsn": 141995,
+      "sampleCount": 260,
+      "medianPurity": 38,
+      "avgPurity": 37.5,
+      "p25Purity": 30,
+      "p75Purity": 43,
+      "score50PlusPct": 20.4,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 21.2,
+      "nativeIpPct": 26.5,
+      "vpnFlagPct": 93.1,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 260,
+          "restrictedRegionPct": 0,
+          "usablePct": 78.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 78.8,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 78.5,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 81.9,
+          "medianScore": 61
+        }
+      }
+    },
+    {
+      "slug": "xtom",
+      "name": "xTom",
+      "category": "vps",
+      "asns": [
+        3258
+      ],
+      "mainAsn": 3258,
+      "sampleCount": 240,
+      "medianPurity": 58,
+      "avgPurity": 52.7,
+      "p25Purity": 48,
+      "p75Purity": 58,
+      "score50PlusPct": 67.9,
+      "score70PlusPct": 1.3,
+      "blacklistAbusePct": 2.9,
+      "nativeIpPct": 91.3,
+      "vpnFlagPct": 88.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 240,
+          "restrictedRegionPct": 0,
+          "usablePct": 96.3,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 96.3,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 96.3,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 97.1,
+          "medianScore": 66
+        }
+      }
+    },
+    {
+      "slug": "kirino",
+      "name": "Kirino",
+      "category": "vps",
+      "asns": [
+        41378
+      ],
+      "mainAsn": 41378,
+      "sampleCount": 194,
+      "medianPurity": 48,
+      "avgPurity": 43.8,
+      "p25Purity": 37,
+      "p75Purity": 58,
+      "score50PlusPct": 34.5,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 27.8,
+      "nativeIpPct": 69.1,
+      "vpnFlagPct": 90.7,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 171,
+          "restrictedRegionPct": 11.9,
+          "usablePct": 77.2,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 72.2,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 72.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 76.3,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "slug": "netcup",
+      "name": "netcup",
+      "category": "vps",
+      "asns": [
+        197540
+      ],
+      "mainAsn": 197540,
+      "sampleCount": 113,
+      "medianPurity": 54,
+      "avgPurity": 50.4,
+      "p25Purity": 48,
+      "p75Purity": 58,
+      "score50PlusPct": 73.5,
+      "score70PlusPct": 1.8,
+      "blacklistAbusePct": 20.4,
+      "nativeIpPct": 99.1,
+      "vpnFlagPct": 92.9,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 113,
+          "restrictedRegionPct": 0,
+          "usablePct": 79.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 80.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 79.6,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 85.8,
+          "medianScore": 67
+        }
+      }
+    }
+  ],
+  "topHostingAsns": [
+    {
+      "asn": 16509,
+      "asnName": "AMAZON-02 - Amazon.com, Inc., US",
+      "providerSlug": "aws",
+      "sampleCount": 11395,
+      "medianPurity": 30,
+      "avgPurity": 32,
+      "p25Purity": 29,
+      "p75Purity": 33,
+      "score50PlusPct": 6.3,
+      "score70PlusPct": 0.1,
+      "blacklistAbusePct": 5.5,
+      "nativeIpPct": 15.8,
+      "vpnFlagPct": 92,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 10220,
+          "restrictedRegionPct": 10.3,
+          "usablePct": 94.8,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 94.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 94.5,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 96.2,
+          "medianScore": 57
+        }
+      }
+    },
+    {
+      "asn": 13335,
+      "asnName": "CLOUDFLARENET - Cloudflare, Inc., US",
+      "providerSlug": "cloudflare",
+      "sampleCount": 3493,
+      "medianPurity": 38,
+      "avgPurity": 38.6,
+      "p25Purity": 35,
+      "p75Purity": 55,
+      "score50PlusPct": 33.5,
+      "score70PlusPct": 4.9,
+      "blacklistAbusePct": 29.5,
+      "nativeIpPct": 30.8,
+      "vpnFlagPct": 63.1,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 3147,
+          "restrictedRegionPct": 9.9,
+          "usablePct": 69,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 70.2,
+          "goodPct": 0.1,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 70.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 73.7,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "asn": 63949,
+      "asnName": "AKAMAI-LINODE-AP - Akamai Connected Cloud, SG",
+      "providerSlug": "linode",
+      "sampleCount": 2820,
+      "medianPurity": 34,
+      "avgPurity": 31.1,
+      "p25Purity": 22,
+      "p75Purity": 45,
+      "score50PlusPct": 17.6,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 24.8,
+      "nativeIpPct": 44.9,
+      "vpnFlagPct": 82.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 2820,
+          "restrictedRegionPct": 0,
+          "usablePct": 74.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 74.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 74.4,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 77.1,
+          "medianScore": 58
+        }
+      }
+    },
+    {
+      "asn": 38136,
+      "asnName": "AKARI-NETWORKS-AS-AP - Akari Networks, HK",
+      "providerSlug": null,
+      "sampleCount": 2022,
+      "medianPurity": 46,
+      "avgPurity": 40.8,
+      "p25Purity": 35,
+      "p75Purity": 55,
+      "score50PlusPct": 37.4,
+      "score70PlusPct": 0.5,
+      "blacklistAbusePct": 32,
+      "nativeIpPct": 95.8,
+      "vpnFlagPct": 90.7,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1741,
+          "restrictedRegionPct": 13.9,
+          "usablePct": 68,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 68.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 67.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 72.1,
+          "medianScore": 56
+        }
+      }
+    },
+    {
+      "asn": 31898,
+      "asnName": "ORACLE-BMC-31898 - Oracle Corporation, US",
+      "providerSlug": "oracle-cloud",
+      "sampleCount": 1928,
+      "medianPurity": 32,
+      "avgPurity": 30.9,
+      "p25Purity": 21,
+      "p75Purity": 40,
+      "score50PlusPct": 13.8,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 12.7,
+      "nativeIpPct": 28.6,
+      "vpnFlagPct": 92.6,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1928,
+          "restrictedRegionPct": 0,
+          "usablePct": 87.3,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 87.3,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 87.3,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 88.5,
+          "medianScore": 58
+        }
+      }
+    },
+    {
+      "asn": 132203,
+      "asnName": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN",
+      "providerSlug": "tencent-cloud",
+      "sampleCount": 1605,
+      "medianPurity": 50,
+      "avgPurity": 38.7,
+      "p25Purity": 0,
+      "p75Purity": 59,
+      "score50PlusPct": 50.5,
+      "score70PlusPct": 0.1,
+      "blacklistAbusePct": 36.6,
+      "nativeIpPct": 94,
+      "vpnFlagPct": 98.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1412,
+          "restrictedRegionPct": 12,
+          "usablePct": 61.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 63.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 63.4,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 65.8,
+          "medianScore": 69
+        }
+      }
+    },
+    {
+      "asn": 36352,
+      "asnName": "AS-COLOCROSSING - HostPapa, US",
+      "providerSlug": "colocrossing",
+      "sampleCount": 1598,
+      "medianPurity": 48,
+      "avgPurity": 47.4,
+      "p25Purity": 44,
+      "p75Purity": 55,
+      "score50PlusPct": 43.9,
+      "score70PlusPct": 0.5,
+      "blacklistAbusePct": 17.3,
+      "nativeIpPct": 92.7,
+      "vpnFlagPct": 93,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1598,
+          "restrictedRegionPct": 0,
+          "usablePct": 82.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 82.7,
+          "goodPct": 0.2,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 82.5,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 85,
+          "medianScore": 59
+        }
+      }
+    },
+    {
+      "asn": 8075,
+      "asnName": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+      "providerSlug": "microsoft-azure",
+      "sampleCount": 1475,
+      "medianPurity": 30,
+      "avgPurity": 27.9,
+      "p25Purity": 4,
+      "p75Purity": 45,
+      "score50PlusPct": 19.3,
+      "score70PlusPct": 2.1,
+      "blacklistAbusePct": 47.8,
+      "nativeIpPct": 39,
+      "vpnFlagPct": 85,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1381,
+          "restrictedRegionPct": 6.4,
+          "usablePct": 52.4,
+          "goodPct": 0.8,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 53.9,
+          "goodPct": 2.1,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 53.1,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 53.2,
+          "medianScore": 53
+        }
+      }
+    },
+    {
+      "asn": 14061,
+      "asnName": "DIGITALOCEAN-ASN - DigitalOcean, LLC, US",
+      "providerSlug": "digitalocean",
+      "sampleCount": 1456,
+      "medianPurity": 38,
+      "avgPurity": 35,
+      "p25Purity": 23,
+      "p75Purity": 50,
+      "score50PlusPct": 29.3,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 31.4,
+      "nativeIpPct": 66.7,
+      "vpnFlagPct": 94.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1456,
+          "restrictedRegionPct": 0,
+          "usablePct": 68.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 68.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 68.4,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 74.9,
+          "medianScore": 57
+        }
+      }
+    },
+    {
+      "asn": 20473,
+      "asnName": "AS-VULTR - The Constant Company, LLC, US",
+      "providerSlug": "vultr",
+      "sampleCount": 1445,
+      "medianPurity": 42,
+      "avgPurity": 40.4,
+      "p25Purity": 30,
+      "p75Purity": 50,
+      "score50PlusPct": 30.1,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 5.6,
+      "nativeIpPct": 55.3,
+      "vpnFlagPct": 92.7,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1445,
+          "restrictedRegionPct": 0,
+          "usablePct": 94.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 94.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 94.1,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 97.2,
+          "medianScore": 64
+        }
+      }
+    },
+    {
+      "asn": 212238,
+      "asnName": "CDNEXT - Datacamp Limited, GB",
+      "providerSlug": "datacamp",
+      "sampleCount": 1231,
+      "medianPurity": 42,
+      "avgPurity": 39.9,
+      "p25Purity": 30,
+      "p75Purity": 54,
+      "score50PlusPct": 34.5,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 42.3,
+      "nativeIpPct": 65.6,
+      "vpnFlagPct": 94.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1192,
+          "restrictedRegionPct": 3.2,
+          "usablePct": 48.2,
+          "goodPct": 0,
+          "medianScore": 17
+        },
+        "streaming": {
+          "usablePct": 49.1,
+          "goodPct": 0,
+          "medianScore": 38
+        },
+        "social": {
+          "usablePct": 49.1,
+          "medianScore": 19
+        },
+        "email": {
+          "usablePct": 64.8,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "asn": 906,
+      "asnName": "DMIT - DMIT Cloud Services, US",
+      "providerSlug": "dmit",
+      "sampleCount": 1220,
+      "medianPurity": 48,
+      "avgPurity": 47.8,
+      "p25Purity": 44,
+      "p75Purity": 57,
+      "score50PlusPct": 43.4,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 2.6,
+      "nativeIpPct": 82.3,
+      "vpnFlagPct": 100,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1081,
+          "restrictedRegionPct": 11.4,
+          "usablePct": 96.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 96.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 96.6,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 97.2,
+          "medianScore": 59
+        }
+      }
+    },
+    {
+      "asn": 25820,
+      "asnName": "IT7NET - IT7 Networks Inc, CA",
+      "providerSlug": "bandwagonhost",
+      "sampleCount": 1093,
+      "medianPurity": 38,
+      "avgPurity": 38.9,
+      "p25Purity": 34,
+      "p75Purity": 44,
+      "score50PlusPct": 6,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 2.1,
+      "nativeIpPct": 4.9,
+      "vpnFlagPct": 93.1,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 1087,
+          "restrictedRegionPct": 0.5,
+          "usablePct": 97.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 97.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 97.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 99.1,
+          "medianScore": 65
+        }
+      }
+    },
+    {
+      "asn": 61112,
+      "asnName": "AkileCloud - AKILE LTD, GB",
+      "providerSlug": "akile",
+      "sampleCount": 1029,
+      "medianPurity": 62,
+      "avgPurity": 62.2,
+      "p25Purity": 54,
+      "p75Purity": 73,
+      "score50PlusPct": 81.4,
+      "score70PlusPct": 32.5,
+      "blacklistAbusePct": 7.1,
+      "nativeIpPct": 51.6,
+      "vpnFlagPct": 2.7,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 734,
+          "restrictedRegionPct": 28.7,
+          "usablePct": 94.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 95.4,
+          "goodPct": 24.9,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 93.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 96,
+          "medianScore": 80
+        }
+      }
+    },
+    {
+      "asn": 199524,
+      "asnName": "GCORE - G-Core Labs S.A., LU",
+      "providerSlug": "gcore",
+      "sampleCount": 1014,
+      "medianPurity": 45,
+      "avgPurity": 42.4,
+      "p25Purity": 35,
+      "p75Purity": 53,
+      "score50PlusPct": 31.5,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 23.8,
+      "nativeIpPct": 78.2,
+      "vpnFlagPct": 84,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 913,
+          "restrictedRegionPct": 10,
+          "usablePct": 76.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 76.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 76.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 81.9,
+          "medianScore": 59
+        }
+      }
+    },
+    {
+      "asn": 45102,
+      "asnName": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN",
+      "providerSlug": "alibaba-cloud",
+      "sampleCount": 1003,
+      "medianPurity": 38,
+      "avgPurity": 34.2,
+      "p25Purity": 25,
+      "p75Purity": 44,
+      "score50PlusPct": 16.7,
+      "score70PlusPct": 0.3,
+      "blacklistAbusePct": 22,
+      "nativeIpPct": 33.4,
+      "vpnFlagPct": 93.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 727,
+          "restrictedRegionPct": 27.5,
+          "usablePct": 72.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 78,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 78,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 80,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "asn": 16276,
+      "asnName": "OVH - OVH SAS, FR",
+      "providerSlug": "ovhcloud",
+      "sampleCount": 993,
+      "medianPurity": 46,
+      "avgPurity": 41.5,
+      "p25Purity": 34,
+      "p75Purity": 54,
+      "score50PlusPct": 38.3,
+      "score70PlusPct": 0.3,
+      "blacklistAbusePct": 35.9,
+      "nativeIpPct": 89.7,
+      "vpnFlagPct": 90.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 991,
+          "restrictedRegionPct": 0.2,
+          "usablePct": 63.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 63.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 63.5,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 67.9,
+          "medianScore": 57
+        }
+      }
+    },
+    {
+      "asn": 138997,
+      "asnName": "EDCL-AS-AP - Eons Data Communications Limited, HK",
+      "providerSlug": null,
+      "sampleCount": 944,
+      "medianPurity": 58,
+      "avgPurity": 64.2,
+      "p25Purity": 58,
+      "p75Purity": 75,
+      "score50PlusPct": 93.1,
+      "score70PlusPct": 39.4,
+      "blacklistAbusePct": 8.6,
+      "nativeIpPct": 50.7,
+      "vpnFlagPct": 0,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 790,
+          "restrictedRegionPct": 16.3,
+          "usablePct": 94.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 94.7,
+          "goodPct": 22.1,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 93,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 97,
+          "medianScore": 85
+        }
+      }
+    },
+    {
+      "asn": 63150,
+      "asnName": "BAGE - BAGE CLOUD LLC, US",
+      "providerSlug": "bage",
+      "sampleCount": 841,
+      "medianPurity": 50,
+      "avgPurity": 50,
+      "p25Purity": 45,
+      "p75Purity": 58,
+      "score50PlusPct": 51.4,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 5.8,
+      "nativeIpPct": 94.5,
+      "vpnFlagPct": 88.9,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 667,
+          "restrictedRegionPct": 20.7,
+          "usablePct": 94.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 94.4,
+          "goodPct": 0.1,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 94.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 96.2,
+          "medianScore": 64
+        }
+      }
+    },
+    {
+      "asn": 396982,
+      "asnName": "GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+      "providerSlug": "google-cloud",
+      "sampleCount": 805,
+      "medianPurity": 39,
+      "avgPurity": 36.4,
+      "p25Purity": 27,
+      "p75Purity": 46,
+      "score50PlusPct": 22.2,
+      "score70PlusPct": 2.4,
+      "blacklistAbusePct": 19,
+      "nativeIpPct": 33.7,
+      "vpnFlagPct": 95.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 775,
+          "restrictedRegionPct": 3.7,
+          "usablePct": 80.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 81,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 80.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 84.6,
+          "medianScore": 68
+        }
+      }
+    },
+    {
+      "asn": 9009,
+      "asnName": "M247 - M247 Europe SRL, RO",
+      "providerSlug": "m247",
+      "sampleCount": 758,
+      "medianPurity": 38,
+      "avgPurity": 34.1,
+      "p25Purity": 24,
+      "p75Purity": 49,
+      "score50PlusPct": 23.9,
+      "score70PlusPct": 0.1,
+      "blacklistAbusePct": 49.6,
+      "nativeIpPct": 70.2,
+      "vpnFlagPct": 94.6,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 711,
+          "restrictedRegionPct": 6.2,
+          "usablePct": 42.6,
+          "goodPct": 0,
+          "medianScore": 14
+        },
+        "streaming": {
+          "usablePct": 43.9,
+          "goodPct": 0,
+          "medianScore": 33
+        },
+        "social": {
+          "usablePct": 43.9,
+          "medianScore": 14
+        },
+        "email": {
+          "usablePct": 57.8,
+          "medianScore": 50
+        }
+      }
+    },
+    {
+      "asn": 401243,
+      "asnName": "KOMI-NET - Komi LLC, US",
+      "providerSlug": null,
+      "sampleCount": 687,
+      "medianPurity": 42,
+      "avgPurity": 39.8,
+      "p25Purity": 33,
+      "p75Purity": 49,
+      "score50PlusPct": 23.3,
+      "score70PlusPct": 0.1,
+      "blacklistAbusePct": 13.5,
+      "nativeIpPct": 66.8,
+      "vpnFlagPct": 89.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 637,
+          "restrictedRegionPct": 7.3,
+          "usablePct": 88.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 86.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 86.5,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 88.2,
+          "medianScore": 56
+        }
+      }
+    },
+    {
+      "asn": 46997,
+      "asnName": "NATOLAB - Black Mesa Corporation, US",
+      "providerSlug": null,
+      "sampleCount": 650,
+      "medianPurity": 58,
+      "avgPurity": 52.3,
+      "p25Purity": 49,
+      "p75Purity": 58,
+      "score50PlusPct": 72.9,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 12.8,
+      "nativeIpPct": 91.7,
+      "vpnFlagPct": 87.7,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 650,
+          "restrictedRegionPct": 0,
+          "usablePct": 87.2,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 87.4,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 87.2,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 88.6,
+          "medianScore": 66
+        }
+      }
+    },
+    {
+      "asn": 54600,
+      "asnName": "PEG-SV - PEG TECH INC, US",
+      "providerSlug": null,
+      "sampleCount": 594,
+      "medianPurity": 54,
+      "avgPurity": 52.2,
+      "p25Purity": 49,
+      "p75Purity": 58,
+      "score50PlusPct": 61.1,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 4.2,
+      "nativeIpPct": 91.2,
+      "vpnFlagPct": 94.3,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 560,
+          "restrictedRegionPct": 5.7,
+          "usablePct": 96.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 95.8,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 95.8,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 97.3,
+          "medianScore": 66
+        }
+      }
+    },
+    {
+      "asn": 63023,
+      "asnName": "AS-GLOBALTELEHOST - GTHost, US",
+      "providerSlug": null,
+      "sampleCount": 593,
+      "medianPurity": 58,
+      "avgPurity": 46.7,
+      "p25Purity": 38,
+      "p75Purity": 58,
+      "score50PlusPct": 64.2,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 26.5,
+      "nativeIpPct": 77.9,
+      "vpnFlagPct": 88.9,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 593,
+          "restrictedRegionPct": 0,
+          "usablePct": 72.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 72.5,
+          "goodPct": 0.2,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 72.5,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 77.4,
+          "medianScore": 66
+        }
+      }
+    },
+    {
+      "asn": 30058,
+      "asnName": "FDCSERVERS - FDCservers.net, US",
+      "providerSlug": null,
+      "sampleCount": 565,
+      "medianPurity": 38,
+      "avgPurity": 36.5,
+      "p25Purity": 29,
+      "p75Purity": 46,
+      "score50PlusPct": 22.7,
+      "score70PlusPct": 0.7,
+      "blacklistAbusePct": 23.7,
+      "nativeIpPct": 31.3,
+      "vpnFlagPct": 84.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 540,
+          "restrictedRegionPct": 4.4,
+          "usablePct": 76.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 76.3,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 76.1,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 79.6,
+          "medianScore": 60
+        }
+      }
+    },
+    {
+      "asn": 37963,
+      "asnName": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN",
+      "providerSlug": "alibaba-cloud",
+      "sampleCount": 519,
+      "medianPurity": 59,
+      "avgPurity": 52,
+      "p25Purity": 53,
+      "p75Purity": 64,
+      "score50PlusPct": 79.6,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 20.2,
+      "nativeIpPct": 99.6,
+      "vpnFlagPct": 100,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 0,
+          "restrictedRegionPct": 100,
+          "usablePct": null,
+          "goodPct": null,
+          "medianScore": null
+        },
+        "streaming": {
+          "usablePct": 79.8,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 79.8,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 85.4,
+          "medianScore": 74
+        }
+      }
+    },
+    {
+      "asn": 45090,
+      "asnName": "TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN",
+      "providerSlug": "tencent-cloud",
+      "sampleCount": 423,
+      "medianPurity": 55,
+      "avgPurity": 44.3,
+      "p25Purity": 22,
+      "p75Purity": 62,
+      "score50PlusPct": 63.6,
+      "score70PlusPct": 0.2,
+      "blacklistAbusePct": 37.1,
+      "nativeIpPct": 99.8,
+      "vpnFlagPct": 98.8,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 0,
+          "restrictedRegionPct": 100,
+          "usablePct": null,
+          "goodPct": null,
+          "medianScore": null
+        },
+        "streaming": {
+          "usablePct": 63.1,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 62.9,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 69.3,
+          "medianScore": 68
+        }
+      }
+    },
+    {
+      "asn": 60068,
+      "asnName": "CDN77 - Datacamp Limited, GB",
+      "providerSlug": null,
+      "sampleCount": 423,
+      "medianPurity": 52,
+      "avgPurity": 45.1,
+      "p25Purity": 36,
+      "p75Purity": 58,
+      "score50PlusPct": 56.3,
+      "score70PlusPct": 1.4,
+      "blacklistAbusePct": 48,
+      "nativeIpPct": 98.1,
+      "vpnFlagPct": 91,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 402,
+          "restrictedRegionPct": 5,
+          "usablePct": 50.5,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 49.6,
+          "goodPct": 0,
+          "medianScore": 47
+        },
+        "social": {
+          "usablePct": 49.4,
+          "medianScore": 27
+        },
+        "email": {
+          "usablePct": 59.8,
+          "medianScore": 64
+        }
+      }
+    },
+    {
+      "asn": 51847,
+      "asnName": "NEAROUTE - Nearoute Limited, HK",
+      "providerSlug": null,
+      "sampleCount": 416,
+      "medianPurity": 36,
+      "avgPurity": 35.4,
+      "p25Purity": 22,
+      "p75Purity": 49,
+      "score50PlusPct": 23.3,
+      "score70PlusPct": 0,
+      "blacklistAbusePct": 27.9,
+      "nativeIpPct": 54.1,
+      "vpnFlagPct": 90.4,
+      "scenarios": {
+        "ai": {
+          "eligibleSamples": 375,
+          "restrictedRegionPct": 9.9,
+          "usablePct": 73.9,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "streaming": {
+          "usablePct": 72.6,
+          "goodPct": 0,
+          "medianScore": 50
+        },
+        "social": {
+          "usablePct": 72.1,
+          "medianScore": 50
+        },
+        "email": {
+          "usablePct": 73.6,
+          "medianScore": 54
+        }
+      }
+    }
+  ],
+  "publicResolvers": [
+    {
+      "ip": "8.8.8.8",
+      "name": "Google Public DNS (Primary)",
+      "asn": 15169,
+      "asnName": "GOOGLE - Google LLC, US",
+      "purity": 68,
+      "level": "suspicious",
+      "country": "US",
+      "checkedAt": "2026-12-18T08:45:49.269Z",
+      "reportUrl": "https://ipure.dev/en/ip/8.8.8.8"
+    },
+    {
+      "ip": "8.8.4.4",
+      "name": "Google Public DNS (Secondary)",
+      "asn": 15169,
+      "asnName": "GOOGLE - Google LLC, US",
+      "purity": 93,
+      "level": "clean",
+      "country": "US",
+      "checkedAt": "2026-11-01T13:16:48.658Z",
+      "reportUrl": "https://ipure.dev/en/ip/8.8.4.4"
+    },
+    {
+      "ip": "1.1.1.1",
+      "name": "Cloudflare DNS (Primary)",
+      "asn": 13335,
+      "asnName": "CLOUDFLARENET - Cloudflare, Inc., US",
+      "purity": 86,
+      "level": "clean",
+      "country": "AU",
+      "checkedAt": "2026-12-17T12:21:10.858Z",
+      "reportUrl": "https://ipure.dev/en/ip/1.1.1.1"
+    },
+    {
+      "ip": "1.0.0.1",
+      "name": "Cloudflare DNS (Secondary)",
+      "asn": 13335,
+      "asnName": "CLOUDFLARENET - Cloudflare, Inc., US",
+      "purity": 86,
+      "level": "clean",
+      "country": "AU",
+      "checkedAt": "2026-10-15T03:57:30.274Z",
+      "reportUrl": "https://ipure.dev/en/ip/1.0.0.1"
+    },
+    {
+      "ip": "9.9.9.9",
+      "name": "Quad9 (Primary)",
+      "asn": 19281,
+      "asnName": "QUAD9-AS-1 - Quad9, US",
+      "purity": 89,
+      "level": "clean",
+      "country": "US",
+      "checkedAt": "2026-09-29T01:16:14.452Z",
+      "reportUrl": "https://ipure.dev/en/ip/9.9.9.9"
+    },
+    {
+      "ip": "149.112.112.112",
+      "name": "Quad9 (Secondary)",
+      "asn": 19281,
+      "asnName": "QUAD9-AS-1 - Quad9, US",
+      "purity": 93,
+      "level": "clean",
+      "country": "US",
+      "checkedAt": "2026-09-29T03:57:54.579Z",
+      "reportUrl": "https://ipure.dev/en/ip/149.112.112.112"
+    },
+    {
+      "ip": "208.67.222.222",
+      "name": "OpenDNS (Primary)",
+      "asn": 36692,
+      "asnName": "CISCO-UMBRELLA - Cisco OpenDNS, LLC, US",
+      "purity": 93,
+      "level": "clean",
+      "country": "US",
+      "checkedAt": "2026-10-26T07:30:45.210Z",
+      "reportUrl": "https://ipure.dev/en/ip/208.67.222.222"
+    },
+    {
+      "ip": "208.67.220.220",
+      "name": "OpenDNS (Secondary)",
+      "asn": 36692,
+      "asnName": "CISCO-UMBRELLA - Cisco OpenDNS, LLC, US",
+      "purity": 93,
+      "level": "clean",
+      "country": "US",
+      "checkedAt": "2026-09-29T03:54:00.992Z",
+      "reportUrl": "https://ipure.dev/en/ip/208.67.220.220"
+    },
+    {
+      "ip": "94.140.14.14",
+      "name": "AdGuard DNS (Primary)",
+      "asn": 212772,
+      "asnName": "ADGUARD - AdGuard Software Limited, CY",
+      "purity": 68,
+      "level": "suspicious",
+      "country": "CY",
+      "checkedAt": "2026-10-19T02:38:39.656Z",
+      "reportUrl": "https://ipure.dev/en/ip/94.140.14.14"
+    },
+    {
+      "ip": "94.140.15.15",
+      "name": "AdGuard DNS (Secondary)",
+      "asn": 212772,
+      "asnName": "ADGUARD - AdGuard Software Limited, CY",
+      "purity": 74,
+      "level": "neutral",
+      "country": "CY",
+      "checkedAt": "2026-09-29T04:25:16.013Z",
+      "reportUrl": "https://ipure.dev/en/ip/94.140.15.15"
+    },
+    {
+      "ip": "185.228.168.9",
+      "name": "CleanBrowsing",
+      "asn": 205157,
+      "asnName": "CIDNOC - Daniel Cid, US",
+      "purity": 78,
+      "level": "neutral",
+      "country": "US",
+      "checkedAt": "2026-09-29T02:47:25.380Z",
+      "reportUrl": "https://ipure.dev/en/ip/185.228.168.9"
+    },
+    {
+      "ip": "76.76.2.0",
+      "name": "Control D",
+      "asn": 398962,
+      "asnName": "CONTROLD - CONTROLD INC., CA",
+      "purity": 59,
+      "level": "suspicious",
+      "country": "CA",
+      "checkedAt": "2026-10-02T22:33:51.909Z",
+      "reportUrl": "https://ipure.dev/en/ip/76.76.2.0"
+    },
+    {
+      "ip": "45.90.28.0",
+      "name": "NextDNS",
+      "asn": 34939,
+      "asnName": "nextdns - NextDNS, Inc., US",
+      "purity": 73,
+      "level": "neutral",
+      "country": "US",
+      "checkedAt": "2026-09-29T00:50:18.705Z",
+      "reportUrl": "https://ipure.dev/en/ip/45.90.28.0"
+    },
+    {
+      "ip": "194.242.2.2",
+      "name": "Mullvad DNS",
+      "asn": 57138,
+      "asnName": "DOH-MULLVAD - LOCIX LIMITED, GB",
+      "purity": 45,
+      "level": "risky",
+      "country": "US",
+      "checkedAt": "2026-09-29T07:26:16.591Z",
+      "reportUrl": "https://ipure.dev/en/ip/194.242.2.2"
+    },
+    {
+      "ip": "4.2.2.1",
+      "name": "Level3 DNS (Primary)",
+      "asn": 3356,
+      "asnName": "LEVEL3 - Level 3 Parent, LLC, US",
+      "purity": 78,
+      "level": "neutral",
+      "country": "US",
+      "checkedAt": "2026-08-20T01:51:09.545Z",
+      "reportUrl": "https://ipure.dev/en/ip/4.2.2.1"
+    },
+    {
+      "ip": "4.2.2.2",
+      "name": "Level3 DNS (Secondary)",
+      "asn": 3356,
+      "asnName": "LEVEL3 - Level 3 Parent, LLC, US",
+      "purity": 100,
+      "level": "pristine",
+      "country": "US",
+      "checkedAt": "2026-09-29T01:04:32.845Z",
+      "reportUrl": "https://ipure.dev/en/ip/4.2.2.2"
+    },
+    {
+      "ip": "114.114.114.114",
+      "name": "114DNS (Primary)",
+      "asn": 21859,
+      "asnName": "ZEN-ECN - Zenlayer Inc, US",
+      "purity": 88,
+      "level": "clean",
+      "country": "CN",
+      "checkedAt": "2026-12-16T15:08:58.392Z",
+      "reportUrl": "https://ipure.dev/en/ip/114.114.114.114"
+    },
+    {
+      "ip": "114.114.115.115",
+      "name": "114DNS (Secondary)",
+      "asn": 21859,
+      "asnName": "ZEN-ECN - Zenlayer Inc, US",
+      "purity": 83,
+      "level": "neutral",
+      "country": "CN",
+      "checkedAt": "2026-11-01T13:17:46.003Z",
+      "reportUrl": "https://ipure.dev/en/ip/114.114.115.115"
+    },
+    {
+      "ip": "223.5.5.5",
+      "name": "Alibaba Public DNS (Primary)",
+      "asn": 45102,
+      "asnName": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",
+      "purity": 57,
+      "level": "suspicious",
+      "country": "CN",
+      "checkedAt": "2026-12-16T12:34:32.608Z",
+      "reportUrl": "https://ipure.dev/en/ip/223.5.5.5"
+    },
+    {
+      "ip": "223.6.6.6",
+      "name": "Alibaba Public DNS (Secondary)",
+      "asn": 45102,
+      "asnName": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN",
+      "purity": 58,
+      "level": "suspicious",
+      "country": "CN",
+      "checkedAt": "2026-11-17T12:20:17.484Z",
+      "reportUrl": "https://ipure.dev/en/ip/223.6.6.6"
+    },
+    {
+      "ip": "119.29.29.29",
+      "name": "Tencent DNSPod (Primary)",
+      "asn": 132203,
+      "asnName": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN",
+      "purity": 41,
+      "level": "risky",
+      "country": "CN",
+      "checkedAt": "2026-12-17T15:46:05.052Z",
+      "reportUrl": "https://ipure.dev/en/ip/119.29.29.29"
+    },
+    {
+      "ip": "182.254.116.116",
+      "name": "Tencent DNSPod (Secondary)",
+      "asn": 45090,
+      "asnName": "TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN",
+      "purity": 74,
+      "level": "neutral",
+      "country": "CN",
+      "checkedAt": "2026-08-20T01:51:49.631Z",
+      "reportUrl": "https://ipure.dev/en/ip/182.254.116.116"
+    },
+    {
+      "ip": "180.76.76.76",
+      "name": "Baidu DNS",
+      "asn": 55967,
+      "asnName": "Baidu - Beijing Baidu Netcom Science and Technology Co., Ltd., CN",
+      "purity": 78,
+      "level": "neutral",
+      "country": "CN",
+      "checkedAt": "2026-09-29T02:00:18.336Z",
+      "reportUrl": "https://ipure.dev/en/ip/180.76.76.76"
+    },
+    {
+      "ip": "117.50.11.11",
+      "name": "OneDNS",
+      "asn": 23724,
+      "asnName": "CHINANET-IDC-BJ-AP - IDC, China Telecommunications Corporation, CN",
+      "purity": 72,
+      "level": "neutral",
+      "country": "CN",
+      "checkedAt": "2026-09-29T08:10:33.578Z",
+      "reportUrl": "https://ipure.dev/en/ip/117.50.11.11"
+    },
+    {
+      "ip": "101.226.4.6",
+      "name": "DNSPai",
+      "asn": 4811,
+      "asnName": "CHINANET-SHANGHAI-MAN - China Telecom (Group), CN",
+      "purity": 96,
+      "level": "pristine",
+      "country": "CN",
+      "checkedAt": "2026-08-20T01:52:17.138Z",
+      "reportUrl": "https://ipure.dev/en/ip/101.226.4.6"
+    },
+    {
+      "ip": "168.95.1.1",
+      "name": "Chunghwa Telecom DNS",
+      "asn": 3462,
+      "asnName": "HINET - Data Communication Business Group, TW",
+      "purity": 96,
+      "level": "pristine",
+      "country": "TW",
+      "checkedAt": "2026-09-21T13:42:58.867Z",
+      "reportUrl": "https://ipure.dev/en/ip/168.95.1.1"
+    },
+    {
+      "ip": "203.80.96.10",
+      "name": "HKBN DNS",
+      "asn": 9269,
+      "asnName": "HKBN-AS-AP - Hong Kong Broadband Network Ltd., HK",
+      "purity": 100,
+      "level": "pristine",
+      "country": "HK",
+      "checkedAt": "2026-09-19T02:52:13.384Z",
+      "reportUrl": "https://ipure.dev/en/ip/203.80.96.10"
+    },
+    {
+      "ip": "156.154.70.1",
+      "name": "Neustar DNS",
+      "asn": 12008,
+      "asnName": "VERCARA - Vercara, LLC, US",
+      "purity": 78,
+      "level": "neutral",
+      "country": "US",
+      "checkedAt": "2026-09-29T00:52:48.154Z",
+      "reportUrl": "https://ipure.dev/en/ip/156.154.70.1"
+    }
+  ]
+}
