@@ -7,9 +7,14 @@
 [![Providers](https://img.shields.io/badge/Cloud%20%26%20VPS%20Providers-27-14b8a6)](#cloud-edge--vps-provider-benchmark)
 [![Updated](https://img.shields.io/badge/Updated-2026--12--20-64748b)](data/index.json)
 [![Hosted MCP](https://img.shields.io/badge/Hosted%20MCP-ipure.dev%2Fen%2Fmcp-2dd4bf)](https://ipure.dev/en/mcp)
+[![YouTube 66s Walkthrough](https://img.shields.io/badge/YouTube-66s%20Walkthrough-ff0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=K6WmMw1ZGqE)
 
 > **Live Tools Powered by This Corpus:**
-> [Check Your IP Live](https://ipure.dev/en) · [Batch Proxy / VPS CSV Cleaner](https://ipure.dev/en/batch) · [Hosted MCP for Claude / Cursor / Agents](https://ipure.dev/en/mcp) · [IPure Agent Skills](https://github.com/milesqi88/ipure-skills) · [API & Watchlist Monitoring](https://ipure.dev/en/pricing)
+> [Check Your IP Live](https://ipure.dev/en?utm_source=github) · [Batch Proxy / VPS CSV Cleaner](https://ipure.dev/en/batch) · [Hosted MCP for Claude / Cursor / Agents](https://ipure.dev/en/mcp) · [IPure Agent Skills](https://github.com/milesqi88/ipure-skills) · [API & Watchlist Monitoring](https://ipure.dev/en/pricing)
+
+[![Would You Use a 58/100 IP for ChatGPT? | IPure in 66 Seconds](https://img.youtube.com/vi/K6WmMw1ZGqE/maxresdefault.jpg)](https://www.youtube.com/watch?v=K6WmMw1ZGqE)
+
+> Watch the 66-second walkthrough on [YouTube](https://www.youtube.com/watch?v=K6WmMw1ZGqE) · Try a live sample report at [ipure.dev/en](https://ipure.dev/en?utm_source=github)
 
 ---
 
