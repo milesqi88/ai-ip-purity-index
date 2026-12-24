@@ -29,7 +29,7 @@ Most IP checkers collapse everything into a single mystery fraud score. **AI IP 
 ## Key Findings (Snapshot: 2026-12-20)
 
 1. **Datacenter penalty ≠ abuse taint (the AWS vs. Azure gap):**
-   **AWS** (12,093 hosting IPs) and **Microsoft Azure** (1,572 hosting IPs) have the **exact same median purity score (30/100)** because both are flagged as cloud ranges—yet **AWS has only 6.0% behavioral blacklist/abuse taint vs. 47.3% on Azure** (nearly 8× higher).
+   **AWS** (12,093 hosting IPs, median **30/100**) and **Microsoft Azure** (1,572 hosting IPs, median **32/100**) sit at almost the exact same baseline because both are flagged as cloud ranges—yet **AWS has only 6.0% behavioral blacklist/abuse taint vs. 47.3% on Azure** (nearly 8× higher).
 2. **Nearly half of tested IPs on high-VPN-density networks carry active abuse records:**
    **M247** (49.5% tainted), **Microsoft Azure** (47.3%), **DigitalOcean** (31.1%), and **Cloudflare** (28.2%) show substantially higher behavioral taint than **BandwagonHost** (2.1%), **Vultr** (5.6%), or **AWS** (6.0%).
 3. **Clean abuse record doesn't guarantee native geolocation:**

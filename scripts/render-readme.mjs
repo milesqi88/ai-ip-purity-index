@@ -431,7 +431,7 @@ Most IP checkers collapse everything into a single mystery fraud score. **AI IP 
 ## Key Findings (Snapshot: ${dateIso})
 
 1. **Datacenter penalty ≠ abuse taint (the AWS vs. Azure gap):**
-   **AWS** (${fmtInt(aws.sampleCount)} hosting IPs) and **Microsoft Azure** (${fmtInt(azure.sampleCount)} hosting IPs) have the **exact same median purity score (${aws.medianPurity}/100)** because both are flagged as cloud ranges—yet **AWS has only ${fmtPct(aws.blacklistAbusePct)} behavioral blacklist/abuse taint vs. ${fmtPct(azure.blacklistAbusePct)} on Azure** (nearly 8× higher).
+   **AWS** (${fmtInt(aws.sampleCount)} hosting IPs, median **${aws.medianPurity}/100**) and **Microsoft Azure** (${fmtInt(azure.sampleCount)} hosting IPs, median **${azure.medianPurity}/100**) sit at almost the exact same baseline because both are flagged as cloud ranges—yet **AWS has only ${fmtPct(aws.blacklistAbusePct)} behavioral blacklist/abuse taint vs. ${fmtPct(azure.blacklistAbusePct)} on Azure** (nearly 8× higher).
 2. **Nearly half of tested IPs on high-VPN-density networks carry active abuse records:**
    **M247** (${fmtPct(m247.blacklistAbusePct)} tainted), **Microsoft Azure** (${fmtPct(azure.blacklistAbusePct)}), **DigitalOcean** (${fmtPct(doProv.blacklistAbusePct)}), and **Cloudflare** (${fmtPct(cf.blacklistAbusePct)}) show substantially higher behavioral taint than **BandwagonHost** (${fmtPct(bwh.blacklistAbusePct)}), **Vultr** (${fmtPct(vultr.blacklistAbusePct)}), or **AWS** (${fmtPct(aws.blacklistAbusePct)}).
 3. **Clean abuse record doesn't guarantee native geolocation:**
